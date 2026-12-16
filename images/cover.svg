@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 420" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#06393f"/>
+      <stop offset="0.55" stop-color="#08717a"/>
+      <stop offset="1" stop-color="#15929a"/>
+    </linearGradient>
+    <linearGradient id="shore" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#d8d2c4"/>
+      <stop offset="1" stop-color="#9f9888"/>
+    </linearGradient>
+    <linearGradient id="foam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#dff8f5" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="420" fill="url(#ocean)"/>
+  <path d="M0 278 C150 240 235 294 380 266 S620 224 770 270 1010 310 1170 260 1430 218 1600 250 V420 H0Z" fill="url(#shore)"/>
+  <path d="M0 260 C155 218 250 278 390 244 S630 208 775 252 1005 286 1174 240 1434 198 1600 230" fill="none" stroke="#f8ffff" stroke-opacity=".8" stroke-width="24"/>
+  <path d="M0 246 C155 206 248 264 390 230 S630 194 775 238 1005 272 1174 226 1434 184 1600 216" fill="none" stroke="url(#foam)" stroke-width="44"/>
+  <path d="M0 128 C150 100 235 142 390 116 M520 82 C655 61 735 108 880 85 M1030 145 C1180 112 1300 153 1450 120" fill="none" stroke="#a8e8e4" stroke-opacity=".16" stroke-width="8" stroke-linecap="round"/>
+  <path d="M95 185 C260 150 330 198 490 166 M720 150 C865 120 965 165 1110 138 M1260 178 C1390 146 1480 178 1570 158" fill="none" stroke="#d7fffb" stroke-opacity=".2" stroke-width="5" stroke-linecap="round"/>
+  <path d="M0 315 C180 286 275 328 425 300 S700 275 850 314 1120 344 1280 305 1480 280 1600 300" fill="none" stroke="#f1eadb" stroke-opacity=".24" stroke-width="5"/>
+</svg>
